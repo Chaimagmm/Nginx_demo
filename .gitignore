@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Docker
+.env
+docker-compose.override.yml
+
+# SSL keys and certs (do NOT commit private keys)
+nginx_certs/*.key
+nginx_certs/*.pem
+
+# Misc
+dist/
+coverage/
